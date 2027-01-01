@@ -54,7 +54,7 @@
   },
   "dependencies": {
     "intellibrix": "workspace:^",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.18",
     "@intellibrix/mcp": "workspace:^"
   },
   "devDependencies": {
